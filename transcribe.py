@@ -1,3 +1,8 @@
+'''
+this script uses a whisper model fine tuned for atc (trained on european flight audio, so sometimes mixes european terms in jfk audio)
+it reads every clip in recordings-atc and saves text in transcripts
+'''
+
 import os, torch
 from transformers import pipeline
 
@@ -6,8 +11,7 @@ MODEL = "jacktol/whisper-medium.en-fine-tuned-for-ATC"
 INPUT_FOLDER = "recordings-atc"
 OUTPUT_FOLDER = "transcripts"
 # short list of words we expect to hear, helps it pick the right names
-PROMPT = "Kennedy Tower, New York Departure, Delta, American, JetBlue, Endeavor, runway three one left, line up and wait, cleared to land."
-
+PROMPT = "Kennedy Tower, Kennedy Ground, New York Departure, New York Approach, Delta, American, JetBlue, United, Endeavor, Republic, Southwest, Spirit, Air Canada, Lufthansa, Emirates, Speedbird, heavy."
 def main():
     # mps runs the model on the GPU, else use cpu
     if torch.backends.mps.is_available():
@@ -22,7 +26,7 @@ def main():
 
     # one folder per model so it can be compared later
     model_name = MODEL.split("/")[-1]
-    out_dir = os.path.join(OUTPUT_FOLDER, model_name + "-prompt")
+    out_dir = os.path.join(OUTPUT_FOLDER, model_name + "-prompt2")
     os.makedirs(out_dir, exist_ok=True)
 
     for filename in sorted(os.listdir(INPUT_FOLDER)):

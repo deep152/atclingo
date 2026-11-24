@@ -1,3 +1,6 @@
+'''
+this script scores whisper transcripts against the hand-written reference files using word error rate (wer)
+'''
 import os, re
 import jiwer
 
@@ -12,6 +15,7 @@ teens = {"ten": 10, "eleven": 11, "twelve": 12, "thirteen": 13, "fourteen": 14,
 tens = {"twenty": 20, "thirty": 30, "forty": 40, "fifty": 50,
         "sixty": 60, "seventy": 70, "eighty": 80, "ninety": 90}
 
+# stitches consecutive number words together into one number string
 def numbers_to_digits(text):
     words = text.split()
     out = []
@@ -59,6 +63,7 @@ def clean(text):
     text = re.sub(r"[^a-z0-9 ]", "", text)
     return " ".join(text.split())
 
+# loop through each model's output folder and compare against reference transcripts
 for model in sorted(os.listdir(OUT_FOLDER)):
     model_dir = os.path.join(OUT_FOLDER, model)
     if not os.path.isdir(model_dir):
