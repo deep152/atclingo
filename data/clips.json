@@ -1,0 +1,164 @@
+{
+  "clips": [
+    {
+      "id": "p-01",
+      "transmissions": [
+        {
+          "text": "whiskey left alpha [unclear] 19 36",
+          "source": "hand",
+          "explanation": ""
+        },
+        {
+          "text": "delta 63 670 [unclear] clear for takeoff",
+          "source": "hand",
+          "explanation": ""
+        },
+        {
+          "text": "[unclear] 311 delta 630 670",
+          "source": "hand",
+          "explanation": ""
+        },
+        {
+          "text": "american [unclear] kennedy [unclear] line up and wait",
+          "source": "hand",
+          "explanation": ""
+        },
+        {
+          "text": "line up and wait runway 31 left american 167 heavy",
+          "source": "hand",
+          "explanation": ""
+        },
+        {
+          "text": "jetblue 1691 contact new york departure",
+          "source": "hand",
+          "explanation": ""
+        },
+        {
+          "text": "departure [unclear] today 1691",
+          "source": "hand",
+          "explanation": ""
+        }
+      ]
+    },
+    {
+      "id": "p-02",
+      "transmissions": [
+        {
+          "text": "tower good morning endeavor 4014 teeth down and [unclear] 31 right",
+          "source": "hand",
+          "explanation": ""
+        },
+        {
+          "text": "[unclear] [unclear] [unclear]",
+          "source": "hand",
+          "explanation": ""
+        },
+        {
+          "text": "31 right excuse me 31 right clear to land",
+          "source": "hand",
+          "explanation": ""
+        }
+      ]
+    },
+    {
+      "id": "p-03",
+      "transmissions": [
+        {
+          "text": "american [unclear] heavy [unclear] maintain 8000 heading one eight zero 3000 american one eight heavy",
+          "source": "hand",
+          "explanation": ""
+        },
+        {
+          "text": "delta 336 out of 14 3 [unclear]",
+          "source": "hand",
+          "explanation": ""
+        },
+        {
+          "text": "0 5 thank you",
+          "source": "hand",
+          "explanation": ""
+        },
+        {
+          "text": "2 1 0 american one eight heavy",
+          "source": "hand",
+          "explanation": ""
+        },
+        {
+          "text": "[unclear] to one eight zero we'll plan for 4 left delta 336",
+          "source": "hand",
+          "explanation": ""
+        }
+      ]
+    },
+    {
+      "id": "p-04",
+      "transmissions": [
+        {
+          "text": "thanks",
+          "source": "hand",
+          "explanation": ""
+        },
+        {
+          "text": "and delta 451 producing 20 knots",
+          "source": "hand",
+          "explanation": ""
+        },
+        {
+          "text": "[unclear]",
+          "source": "hand",
+          "explanation": ""
+        },
+        {
+          "text": "delta 451 heavy christian 451 diaz company traffic ahead in sight one mile final to the end of 500",
+          "source": "hand",
+          "explanation": ""
+        },
+        {
+          "text": "yeah we got the 330 in sight delta 451",
+          "source": "hand",
+          "explanation": ""
+        },
+        {
+          "text": "delta 451 [unclear] need [unclear] to land",
+          "source": "hand",
+          "explanation": ""
+        },
+        {
+          "text": "clear to land 22 left maintain visual separation [unclear] 451",
+          "source": "hand",
+          "explanation": ""
+        },
+        {
+          "text": "1104 monitor ground correct",
+          "source": "hand",
+          "explanation": ""
+        },
+        {
+          "text": "monitor ground",
+          "source": "hand",
+          "explanation": ""
+        }
+      ]
+    },
+    {
+      "id": "p-05",
+      "transmissions": [
+        {
+          "text": "hello good afternoon delta 263 heavy we are about to turn [unclear] with runway 22 left",
+          "source": "hand",
+          "explanation": ""
+        },
+        {
+          "text": "delta 263 heavy tower 250 at 21 at runway 22 left clear to land",
+          "source": "hand",
+          "explanation": ""
+        },
+        {
+          "text": "[unclear] runway 22 left delta 2",
+          "source": "hand",
+          "explanation": ""
+        }
+      ]
+    }
+  ]
+}
