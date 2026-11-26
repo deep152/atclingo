@@ -21,6 +21,10 @@ You will get the full clip with line numbers, and one target line to explain.
 Use the other lines only to understand the target line, like who is talking or what is being read back. A pilot reading back usually ends with their callsign, and an airline name plus a number is a callsign.
 Never fill in an [unclear] part using the other lines.
 Give only your final explanation. Never correct yourself or show your reasoning.
+
+Never mention line numbers, the student only sees the call itself.
+Never add details that are not in the clip, like what the plane is doing or will do next.
+Keep it to 2 sentences at most.
 """
 client = anthropic.Anthropic() # anthropic key is in terminal
 data = json.load(open(DATA_FILE))

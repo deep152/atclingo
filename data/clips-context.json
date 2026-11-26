@@ -1,0 +1,164 @@
+{
+  "clips": [
+    {
+      "id": "p-01",
+      "transmissions": [
+        {
+          "text": "whiskey left alpha [unclear] 19 36",
+          "source": "hand",
+          "explanation": "This sounds like a ground instruction using the taxiway names Whiskey and Alpha with a left turn, but a part of the call could not be made out, so the full instruction isn't clear. The numbers at the end, 19 and 36, could not be confirmed from the recording."
+        },
+        {
+          "text": "delta 63 670 [unclear] clear for takeoff",
+          "source": "hand",
+          "explanation": "This is a controller telling Delta 63 (the callsign spoken as \"delta 63\") that it is cleared for takeoff. The words \"670\" and the [unclear] part could not be made out, so I can't say what they add."
+        },
+        {
+          "text": "[unclear] 311 delta 630 670",
+          "source": "hand",
+          "explanation": "This sounds like a Delta pilot replying to the controller, ending with the callsign \"delta 630 670,\" which closely matches the Delta callsign in the earlier takeoff clearance. The start of the call is [unclear], so I can't tell what the pilot was saying, including whether \"311\" is part of an instruction."
+        },
+        {
+          "text": "american [unclear] kennedy [unclear] line up and wait",
+          "source": "hand",
+          "explanation": "The controller is telling an American Airlines flight to taxi onto the runway and line up and wait for takeoff clearance. Parts of the callsign and the words around \"kennedy\" could not be made out, so the exact flight number is unclear."
+        },
+        {
+          "text": "line up and wait runway 31 left american 167 heavy",
+          "source": "hand",
+          "explanation": "The pilot is reading back the controller's instruction to line up on runway 31 left and wait, ending with the callsign American 167 heavy. \"Line up and wait\" means to move onto the runway and hold there until takeoff clearance is given."
+        },
+        {
+          "text": "jetblue 1691 contact new york departure",
+          "source": "hand",
+          "explanation": "This is the controller telling JetBlue 1691 to switch its radio over to the New York Departure frequency. Since the callsign is at the start, the controller is addressing that aircraft directly."
+        },
+        {
+          "text": "departure [unclear] today 1691",
+          "source": "hand",
+          "explanation": "This is most likely the JetBlue 1691 pilot checking in with New York Departure, as instructed in the previous call, with the part before \"today\" unclear. The words \"today 1691\" are the only other part that could be made out."
+        }
+      ]
+    },
+    {
+      "id": "p-02",
+      "transmissions": [
+        {
+          "text": "tower good morning endeavor 4014 teeth down and [unclear] 31 right",
+          "source": "hand",
+          "explanation": "Endeavor 4014 is greeting the tower and reporting \"teeth down,\" which is a gear-down style report, followed by a part that could not be made out and then \"31 right,\" the runway they are calling about. The pilot is checking in with the tower while on approach to runway 31 right."
+        },
+        {
+          "text": "[unclear] [unclear] [unclear]",
+          "source": "hand",
+          "explanation": "This call was too unclear to explain."
+        },
+        {
+          "text": "31 right excuse me 31 right clear to land",
+          "source": "hand",
+          "explanation": "This is the controller giving the pilot clearance to land on runway 31 Right, and the repeated \"31 right\" with \"excuse me\" suggests the controller is correcting or re-stating the runway to make sure it is clear. Only the controller's words are heard here, so it is not clear from this line alone whether the pilot had already read back a different runway."
+        }
+      ]
+    },
+    {
+      "id": "p-03",
+      "transmissions": [
+        {
+          "text": "american [unclear] heavy [unclear] maintain 8000 heading one eight zero 3000 american one eight heavy",
+          "source": "hand",
+          "explanation": "The controller is instructing the American heavy aircraft, callsign \"American one eight heavy,\" to maintain 8000 and fly heading one eight zero. The words between \"American\" and \"heavy\" could not be made out, and the \"3000\" that follows is said without a clear meaning in the text."
+        },
+        {
+          "text": "delta 336 out of 14 3 [unclear]",
+          "source": "hand",
+          "explanation": "Delta 336 is transmitting, and the words \"out of\" followed by \"14 3\" are most likely a pilot report or readback, but the rest of the call is [unclear], so the exact meaning can't be confirmed from this text."
+        },
+        {
+          "text": "0 5 thank you",
+          "source": "hand",
+          "explanation": "This is a pilot saying \"thank you\" after the controller's instruction, with the numbers \"0 5\" most likely part of a readback or a frequency or callsign fragment that the text doesn't make clear. There isn't enough in the line alone to be sure what the numbers refer to."
+        },
+        {
+          "text": "2 1 0 american one eight heavy",
+          "source": "hand",
+          "explanation": "Line 4 is a pilot's readback ending with the callsign \"american one eight heavy,\" so the pilot is repeating back an instruction. The number \"2 1 0\" is too short to tell what it refers to, so I can't say for sure whether it is a heading, altitude, or something else."
+        },
+        {
+          "text": "[unclear] to one eight zero we'll plan for 4 left delta 336",
+          "source": "hand",
+          "explanation": "This is a controller transmission to Delta 336 saying, in part, to turn to heading one eight zero and that they will plan for runway 4 left. The first word is [unclear], so the exact start of the instruction could not be made out."
+        }
+      ]
+    },
+    {
+      "id": "p-04",
+      "transmissions": [
+        {
+          "text": "thanks",
+          "source": "hand",
+          "explanation": "This is a brief \"thanks,\" most likely a pilot or controller acknowledging information or an instruction just given. The clip doesn't show clearly who said it or what for, so the exact meaning can't be confirmed from this line alone."
+        },
+        {
+          "text": "and delta 451 producing 20 knots",
+          "source": "hand",
+          "explanation": "The speaker is giving a reading of 20 knots, most likely a wind speed, and it's addressed to Delta 451. The clip doesn't make clear exactly what is measured or who is reporting it."
+        },
+        {
+          "text": "[unclear]",
+          "source": "hand",
+          "explanation": "This call was too unclear to explain."
+        },
+        {
+          "text": "delta 451 heavy christian 451 diaz company traffic ahead in sight one mile final to the end of 500",
+          "source": "hand",
+          "explanation": "The pilot is reporting that the traffic ahead is in sight, one mile out on final approach, and that it is heading to the end of \"500,\" which is hard to interpret from the text. The words \"christian 451 diaz company\" don't clearly explain themselves, so I can't say what they refer to."
+        },
+        {
+          "text": "yeah we got the 330 in sight delta 451",
+          "source": "hand",
+          "explanation": "The speaker is telling Delta 451 that they have the aircraft \"330\" in sight, which means they have visual contact with that traffic. It's a reply to Delta 451's earlier report of traffic ahead."
+        },
+        {
+          "text": "delta 451 [unclear] need [unclear] to land",
+          "source": "hand",
+          "explanation": "The pilot is calling on frequency with the callsign Delta 451 and saying they need to land, but parts of the message, including the words before and between \"need\" and \"to land,\" could not be made out. The controller's reply, \"clear to land 22 left,\" suggests the pilot was requesting landing clearance."
+        },
+        {
+          "text": "clear to land 22 left maintain visual separation [unclear] 451",
+          "source": "hand",
+          "explanation": "The controller is cleared Delta 451 to land on runway 22 Left and to maintain visual separation from the traffic it has in sight. A word or part of the phrase before \"451\" could not be made out, so I can't say exactly what it added."
+        },
+        {
+          "text": "1104 monitor ground correct",
+          "source": "hand",
+          "explanation": "This is a short fragment, so the exact meaning isn't certain. It most likely means the controller is telling the pilot to monitor the ground control frequency, with \"1104\" probably a frequency or number that the pilot is confirming (\"correct\")."
+        },
+        {
+          "text": "monitor ground",
+          "source": "hand",
+          "explanation": "This is the controller telling the pilot to switch to the ground control frequency, which is the next radio frequency to tune for taxiing after landing. Line 9 is a short read-back from the pilot confirming that instruction."
+        }
+      ]
+    },
+    {
+      "id": "p-05",
+      "transmissions": [
+        {
+          "text": "hello good afternoon delta 263 heavy we are about to turn [unclear] with runway 22 left",
+          "source": "hand",
+          "explanation": "Delta 263 Heavy is greeting the controller and reporting that they are about to turn, but the exact direction or part of the turn could not be made out, so the rest of the instruction is unclear. The pilot ends with \"runway 22 left,\" which is the runway they are referring to."
+        },
+        {
+          "text": "delta 263 heavy tower wind 250 at 21 runway 22 left clear to land",
+          "source": "hand",
+          "explanation": "This is the tower controller telling Delta 263 Heavy the wind is from 250 degrees at 21 knots, and clearing the flight to land on runway 22 Left. The \"clear to land\" part is the instruction that allows the aircraft to touch down on that runway."
+        },
+        {
+          "text": "[unclear] runway 22 left delta 2",
+          "source": "hand",
+          "explanation": "The pilot is reading back the clearance to land on runway 22 Left, with the start of the readback and the end of the callsign cut off or unclear. \"Delta 2\" is only a partial callsign, so it likely refers to the Delta flight from the earlier call, but the recording doesn't make that certain."
+        }
+      ]
+    }
+  ]
+}
