@@ -1,0 +1,164 @@
+{
+  "clips": [
+    {
+      "id": "p-01",
+      "transmissions": [
+        {
+          "text": "whiskey left alpha [unclear] 19 36",
+          "source": "hand",
+          "explanation": "This transmission se"
+        },
+        {
+          "text": "delta 63 670 [unclear] clear for takeoff",
+          "source": "hand",
+          "explanation": "This is a takeoff clearance for Delta 63, the call"
+        },
+        {
+          "text": "[unclear] 311 delta 630 670",
+          "source": "hand",
+          "explanation": "The first word could not be made out, so I can't"
+        },
+        {
+          "text": "american [unclear] kennedy [unclear] line up and wait",
+          "source": "hand",
+          "explanation": "This transmission is an instruction from JFK tower to an American Airlines aircraft (the \"american\" part is the airline name, and the callsign number was unclear) to taxi onto the runway, line up, and hold there until cleared for takeoff. The \"[unclear]\" parts after \"american\" and \"kennedy\" could not be made out, so I can't tell you the exact callsign or what was said at those points."
+        },
+        {
+          "text": "line up and wait runway 31 left american 167 heavy",
+          "source": "hand",
+          "explanation": "This call is telling American 167 Heavy to taxi onto runway 31 Left and line up on the runway, then wait there for takeoff clearance. \"Heavy\" means it is a wake turbulence category heavy aircraft, so the controller is giving it that extra spacing awareness."
+        },
+        {
+          "text": "jetblue 1691 contact new york departure",
+          "source": "hand",
+          "explanation": "JetBlue 1691, the controller is telling you to switch your radio to the New York Departure frequency now. Give that new frequency a call once you tune to it."
+        },
+        {
+          "text": "departure [unclear] today 1691",
+          "source": "hand",
+          "explanation": ""
+        }
+      ]
+    },
+    {
+      "id": "p-02",
+      "transmissions": [
+        {
+          "text": "tower good morning endeavor 4014 teeth down and [unclear] 31 right",
+          "source": "hand",
+          "explanation": ""
+        },
+        {
+          "text": "[unclear] [unclear] [unclear]",
+          "source": "hand",
+          "explanation": "This call was too unclear to explain."
+        },
+        {
+          "text": "31 right excuse me 31 right clear to land",
+          "source": "hand",
+          "explanation": ""
+        }
+      ]
+    },
+    {
+      "id": "p-03",
+      "transmissions": [
+        {
+          "text": "american [unclear] heavy [unclear] maintain 8000 heading one eight zero 3000 american one eight heavy",
+          "source": "hand",
+          "explanation": ""
+        },
+        {
+          "text": "delta 336 out of 14 3 [unclear]",
+          "source": "hand",
+          "explanation": ""
+        },
+        {
+          "text": "0 5 thank you",
+          "source": "hand",
+          "explanation": "You're welcome! I don't see a radio call in your message, just \"0 5 thank you.\" Please paste the transcript of the ATC transmission from JFK, and I'll explain what it means in plain English."
+        },
+        {
+          "text": "2 1 0 american one eight heavy",
+          "source": "hand",
+          "explanation": ""
+        },
+        {
+          "text": "[unclear] to one eight zero we'll plan for 4 left delta 336",
+          "source": "hand",
+          "explanation": ""
+        }
+      ]
+    },
+    {
+      "id": "p-04",
+      "transmissions": [
+        {
+          "text": "thanks",
+          "source": "hand",
+          "explanation": "You're welcome! I don't see a radio call in your message yet, so there's nothing to explain. Send me the transmission you'd like help with, and I'll break it down for you in one or two sentences."
+        },
+        {
+          "text": "and delta 451 producing 20 knots",
+          "source": "hand",
+          "explanation": ""
+        },
+        {
+          "text": "[unclear]",
+          "source": "hand",
+          "explanation": "This call was too unclear to explain."
+        },
+        {
+          "text": "delta 451 heavy christian 451 diaz company traffic ahead in sight one mile final to the end of 500",
+          "source": "hand",
+          "explanation": ""
+        },
+        {
+          "text": "yeah we got the 330 in sight delta 451",
+          "source": "hand",
+          "explanation": "This is a pilot (Delta 451) telling ATC that they have visual contact with the traffic they were told about, which is the aircraft at 330. In other words, they can see the other plane and are taking responsibility for keeping it in sight."
+        },
+        {
+          "text": "delta 451 [unclear] need [unclear] to land",
+          "source": "hand",
+          "explanation": "This appears to be a call from or to Delta 451 saying they need [unclear] to land,"
+        },
+        {
+          "text": "clear to land 22 left maintain visual separation [unclear] 451",
+          "source": "hand",
+          "explanation": ""
+        },
+        {
+          "text": "1104 monitor ground correct",
+          "source": "hand",
+          "explanation": ""
+        },
+        {
+          "text": "monitor ground",
+          "source": "hand",
+          "explanation": "\"Monitor ground\" means you should tune your radio to the ground control frequency and listen to it, so you'll hear taxi instructions meant for other aircraft and be ready for your own. It's usually a heads-up before a frequency change."
+        }
+      ]
+    },
+    {
+      "id": "p-05",
+      "transmissions": [
+        {
+          "text": "hello good afternoon delta 263 heavy we are about to turn [unclear] with runway 22 left",
+          "source": "hand",
+          "explanation": ""
+        },
+        {
+          "text": "delta 263 heavy tower 250 at 21 at runway 22 left clear to land",
+          "source": "hand",
+          "explanation": ""
+        },
+        {
+          "text": "[unclear] runway 22 left delta 2",
+          "source": "hand",
+          "explanation": ""
+        }
+      ]
+    }
+  ]
+}
