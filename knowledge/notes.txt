@@ -1,0 +1,43 @@
+Callsigns: an airline name plus a flight number is a callsign, like "Delta 336" or "JetBlue 1691". Pilots usually say their callsign at the end of a readback. Controllers usually say it at the start of an instruction.
+
+Readback: after an instruction, the pilot repeats the key parts back (runway, altitude, heading, frequency, hold short) and ends with their callsign. This lets the controller catch mistakes.
+
+Heavy: "heavy" after a callsign means a large aircraft (max takeoff weight 300,000 lbs or more), like a 777 or A330. Controllers and pilots say it because heavy aircraft make strong wake turbulence.
+
+Endeavor: "Endeavor" is the callsign of Endeavor Air, a regional airline that flies as Delta Connection.
+
+Brickyard: "Brickyard" is the callsign of Republic Airways, a regional airline.
+
+Speedbird: "Speedbird" is the callsign of British Airways.
+
+Company traffic: "company traffic" means another aircraft from the same airline as the one being spoken to.
+
+Traffic in sight: when a pilot says they have the traffic "in sight", they can see the other aircraft the controller pointed out. The controller may then tell them to follow it or maintain visual separation.
+
+Visual separation: "maintain visual separation" means the pilot is responsible for keeping a safe distance from the traffic they have in sight, instead of the controller spacing them.
+
+Cleared to land: "cleared to land runway 22 left" is permission to land on that runway. Pilots read back the runway with their callsign.
+
+Cleared for takeoff: "cleared for takeoff" is permission to begin the takeoff roll on the assigned runway.
+
+Line up and wait: "line up and wait" means taxi onto the runway and hold in position. It is not a takeoff clearance.
+
+Wind: tower gives wind as direction then speed, like "wind 250 at 21", meaning wind from 250 degrees at 21 knots. It is often given with a landing or takeoff clearance.
+
+Contact vs monitor: "contact ground" means switch to that frequency and call them. "Monitor ground" means switch and listen only, do not call, they will call you.
+
+Contact departure: "contact New York departure" means switch to the departure controller's frequency and check in, usually right after takeoff.
+
+Heading: "heading one eight zero" means fly a magnetic heading of 180 degrees (south). Headings are said as three separate digits.
+
+Altitude: "maintain 8000" means stay at 8,000 feet. "Climb and maintain" or "descend and maintain" means change to that altitude and stay there.
+
+Plan for runway: "plan for runway 4 left" or "expect runway 4 left" tells the pilot which runway to prepare for, but it is not a clearance.
+
+JFK runways: JFK has four runways: 4L/22R, 4R/22L, 13L/31R and 13R/31L. The same strip of pavement has two numbers, one for each direction.
+
+JFK controllers: "Kennedy Tower" handles takeoffs and landings. "Kennedy Ground" handles taxiing. "New York Approach" and "New York Departure" handle planes arriving and departing around the area.
+
+Taxiways: taxiways at JFK have letter names said in the phonetic alphabet, like "Alpha" (A) or "Whiskey" (W). A taxi instruction lists the taxiways in order.
+
+Fragments: radio calls often get cut off or stepped on, so a recording may only catch the end of a callsign or a number. A partial callsign like "Delta 2" is usually the end or start of a longer one.
