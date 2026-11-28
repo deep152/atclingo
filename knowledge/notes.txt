@@ -10,9 +10,9 @@ Brickyard: "Brickyard" is the callsign of Republic Airways, a regional airline.
 
 Speedbird: "Speedbird" is the callsign of British Airways.
 
-Company traffic: "company traffic" means another aircraft from the same airline as the one being spoken to.
+Traffic in sight: when a pilot says they have the traffic "in sight", like "we got the 330 in sight" or "traffic in sight", they can see the other aircraft the controller pointed out. The controller may then tell them to follow it or maintain visual separation.
 
-Traffic in sight: when a pilot says they have the traffic "in sight", they can see the other aircraft the controller pointed out. The controller may then tell them to follow it or maintain visual separation.
+Company traffic: "company traffic" means another aircraft from the same airline as the one being spoken to. A controller says it when pointing out traffic, like "company traffic ahead one mile final", and the pilot answers that they have it in sight.
 
 Visual separation: "maintain visual separation" means the pilot is responsible for keeping a safe distance from the traffic they have in sight, instead of the controller spacing them.
 

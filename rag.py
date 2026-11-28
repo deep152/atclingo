@@ -15,7 +15,7 @@ EMBED_MODEL = "all-MiniLM-L6-v2"
 # how many notes to give per call
 TOP_K = 3
 # notes below this score are too unrelated, leave them out
-MIN_SCORE = 0.30
+MIN_SCORE = 0.25
 
 # same rules as explain.py so the only difference is the notes
 RULES = """
@@ -115,7 +115,7 @@ for clip in data["clips"]:
                 if block.type == "text":
                     text = block.text.strip()
 
-            if "wait," not in text.lower() and "corrected" not in text.lower():
+            if "wait, i" not in text.lower() and "corrected explanation" not in text.lower():
                 break
             print("    it corrected itself, trying again")
         t["explanation"] = text
