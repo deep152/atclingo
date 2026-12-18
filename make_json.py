@@ -1,5 +1,5 @@
 '''
-this packs all the separate hand transcript .txt files into one clean json file
+This packs all the separate hand transcript .txt files into one clean json file
 so next part can easily read it, without wiping out explanations already written
 '''
 import os, json

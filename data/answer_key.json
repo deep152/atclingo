@@ -1,0 +1,152 @@
+[
+  {
+    "id": "p-01 line 1",
+    "text": "whiskey left alpha [unclear] 19 36",
+    "sure": "check",
+    "answer": "Most likely a taxi instruction or readback using taxiways Whiskey and Alpha, with a left turn onto Alpha. Part of it is unclear. 19 and 36 are not JFK runways (JFK only has 4/22 and 13/31), so those numbers are probably part of a callsign, not runways."
+  },
+  {
+    "id": "p-01 line 2",
+    "text": "delta 63 670 [unclear] clear for takeoff",
+    "sure": "yes",
+    "answer": "The controller is clearing a Delta flight for takeoff. The flight number isn't certain (\"63 670\" sounds garbled) and the unclear part probably had the runway."
+  },
+  {
+    "id": "p-01 line 3",
+    "text": "[unclear] 311 delta 630 670",
+    "sure": "check",
+    "answer": "Most likely the Delta pilot reading back the takeoff clearance, ending with their callsign (the same Delta flight as the call before). The start is unclear, so what was read back can't be confirmed."
+  },
+  {
+    "id": "p-01 line 4",
+    "text": "american [unclear] kennedy [unclear] line up and wait",
+    "sure": "yes",
+    "answer": "The controller (Kennedy Tower) is telling an American flight to line up and wait: taxi onto the runway and hold there, not cleared for takeoff yet. The flight number and some words are unclear."
+  },
+  {
+    "id": "p-01 line 5",
+    "text": "line up and wait runway 31 left american 167 heavy",
+    "sure": "yes",
+    "answer": "American 167 Heavy is reading back the instruction: line up and wait on runway 31 Left, meaning enter the runway and hold, not cleared for takeoff. The callsign at the end shows it's the pilot's readback."
+  },
+  {
+    "id": "p-01 line 6",
+    "text": "jetblue 1691 contact new york departure",
+    "sure": "yes",
+    "answer": "The controller is telling JetBlue 1691 to switch to the New York Departure frequency and check in, which happens right after takeoff."
+  },
+  {
+    "id": "p-01 line 7",
+    "text": "departure [unclear] today 1691",
+    "sure": "check",
+    "answer": "JetBlue 1691 acknowledging the switch to departure and ending with its callsign. \"Today\" is probably \"good day\"; part of the call is unclear."
+  },
+  {
+    "id": "p-02 line 1",
+    "text": "tower good morning endeavor 4014 teeth down and [unclear] 31 right",
+    "sure": "yes",
+    "answer": "Endeavor 4014 (Endeavor Air, a Delta Connection regional airline) is checking in with the tower on approach to runway 31 Right. \"Teeth down\" is probably misheard and can't be explained; part of the call is unclear."
+  },
+  {
+    "id": "p-02 line 3",
+    "text": "31 right excuse me 31 right clear to land",
+    "sure": "yes",
+    "answer": "The controller is clearing the plane to land on runway 31 Right, saying \"excuse me\" to correct or repeat the runway."
+  },
+  {
+    "id": "p-03 line 1",
+    "text": "american [unclear] heavy [unclear] maintain 8000 heading one eight zero 3000 american one eight heavy",
+    "sure": "check",
+    "answer": "American 18 Heavy (a large aircraft) is given 8,000 feet and heading 180 (south). The end, \"american one eight heavy\", sounds like the pilot reading it back, so two calls may be run together here. \"3000\" and the unclear parts can't be explained."
+  },
+  {
+    "id": "p-03 line 2",
+    "text": "delta 336 out of 14 3 [unclear]",
+    "sure": "check",
+    "answer": "Delta 336 is checking in and reporting its altitude: \"out of\" means leaving an altitude, so this is probably leaving 14,000 (or 1,400) feet. The rest, like the altitude it's going to, is unclear."
+  },
+  {
+    "id": "p-03 line 3",
+    "text": "0 5 thank you",
+    "sure": "yes",
+    "answer": "A short \"thank you\" ending a call, most likely the pilot. \"0 5\" is just the end of a number (maybe a frequency or altitude) and can't be identified."
+  },
+  {
+    "id": "p-03 line 4",
+    "text": "2 1 0 american one eight heavy",
+    "sure": "check",
+    "answer": "American 18 Heavy reading back \"210\" from an instruction, most likely a heading or a speed of 210 knots. Which one isn't certain."
+  },
+  {
+    "id": "p-03 line 5",
+    "text": "[unclear] to one eight zero we'll plan for 4 left delta 336",
+    "sure": "check",
+    "answer": "Delta 336 reading back a turn to heading 180 and saying they'll plan for runway 4 Left (expect that runway, not a landing clearance). \"We'll\" and the callsign at the end show it's the pilot. The start is unclear."
+  },
+  {
+    "id": "p-04 line 1",
+    "text": "thanks",
+    "sure": "yes",
+    "answer": "A short \"thanks\" acknowledging the previous call. Who said it isn't clear from the clip."
+  },
+  {
+    "id": "p-04 line 2",
+    "text": "and delta 451 producing 20 knots",
+    "sure": "check",
+    "answer": "A call to Delta 451 that mentions 20 knots. \"Producing\" is probably misheard (it could be a speed instruction or a wind report), so the exact meaning can't be confirmed."
+  },
+  {
+    "id": "p-04 line 4",
+    "text": "delta 451 heavy christian 451 diaz company traffic ahead in sight one mile final to the end of 500",
+    "sure": "yes",
+    "answer": "The controller is calling Delta 451 Heavy to point out company traffic (another Delta plane) ahead on about a one mile final, likely asking if they have it in sight. \"Christian 451 diaz\" and \"to the end of 500\" are probably misheard."
+  },
+  {
+    "id": "p-04 line 5",
+    "text": "yeah we got the 330 in sight delta 451",
+    "sure": "yes",
+    "answer": "The Delta 451 pilot is reporting they can see the traffic, an Airbus A330 (\"330\" is the aircraft type). Callsign at the end shows it's the pilot."
+  },
+  {
+    "id": "p-04 line 6",
+    "text": "delta 451 [unclear] need [unclear] to land",
+    "sure": "yes",
+    "answer": "Delta 451 (the pilot) calling the tower about landing; parts are unclear, so the exact words can't be confirmed. The tower answers in the next call with the landing clearance."
+  },
+  {
+    "id": "p-04 line 7",
+    "text": "clear to land 22 left maintain visual separation [unclear] 451",
+    "sure": "yes",
+    "answer": "The tower clearing Delta 451 to land on runway 22 Left and telling them to maintain visual separation from the traffic they have in sight (the pilot keeps their own spacing). Part is unclear."
+  },
+  {
+    "id": "p-04 line 8",
+    "text": "1104 monitor ground correct",
+    "sure": "check",
+    "answer": "Probably the controller telling an aircraft to monitor ground (switch to ground and listen, don't call, they'll call you) and saying \"correct\" to confirm a readback. \"1104\" is unclear, maybe part of a callsign."
+  },
+  {
+    "id": "p-04 line 9",
+    "text": "monitor ground",
+    "sure": "yes",
+    "answer": "The pilot reading back \"monitor ground\": switch to the ground frequency and listen only."
+  },
+  {
+    "id": "p-05 line 1",
+    "text": "hello good afternoon delta 263 heavy we are about to turn [unclear] with runway 22 left",
+    "sure": "yes",
+    "answer": "Delta 263 Heavy checking in with the tower, about to turn onto final approach for runway 22 Left. The word after \"turn\" is unclear (most likely \"final\")."
+  },
+  {
+    "id": "p-05 line 2",
+    "text": "delta 263 heavy tower wind 250 at 21 runway 22 left clear to land",
+    "sure": "yes",
+    "answer": "The tower is clearing Delta 263 Heavy to land on runway 22 Left and giving the wind: from 250 degrees at 21 knots."
+  },
+  {
+    "id": "p-05 line 3",
+    "text": "[unclear] runway 22 left delta 2",
+    "sure": "yes",
+    "answer": "The Delta 263 Heavy pilot reading back the landing clearance for runway 22 Left. The start is unclear and the callsign got cut off after \"delta 2\"."
+  }
+]

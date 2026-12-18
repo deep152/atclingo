@@ -6,7 +6,7 @@ A tool that records real air traffic control radio from JFK, turns it into text,
 
 I'm working toward my private pilot license, and ATC is really hard to follow by ear. I space out my lessons to save up for flight hours, so like chair flying, I wanted a way to keep practicing ATC on the ground between lessons.
 
-During an actual lesson, I'm trying to fly the plane and force that 70% outside, 30% inside scan instead of chasing needles. With so much going on, trying to understand ATC on top of it is a whole new challenge. Other students I've talked to say the same. If there's a week between lessons, getting back up to speed takes a good chunk of the hour. These skills don't get automatic for a while.
+During an actual lesson, I'm trying to fly the plane and force that 70% outside, 30% inside scan instead of chasing needles. With so much going on, trying to understand ATC on top of it is a whole new challenge and a lot of others would agree. If there's a week between lessons, getting back up to speed takes a good chunk of the hour. These skills don't get automatic for a while.
 
 There are some great apps for this, like [ATC - Live Air Traffic Radio](https://apps.apple.com/us/app/atc-live-air-traffic-radio/id6755132266) on the App Store. They show transcripts of live ATC and have clean UIs, almost like Duolingo. But most of them are behind a paywall. The free stuff I found is either a radio-call practice sim or a self-hosted project that's hard to set up.
 
@@ -50,7 +50,31 @@ Frequencies I listen to: Tower 119.1 and 123.9, Ground 121.9, New York Approach 
 
 RAG mostly fixed who was talking (controller vs pilot) and terms like "monitor ground" and "company traffic". Retrieval is still the weak spot on short, number-heavy lines.
 
-This is a small test set (5 clips, 25 transmissions), and I tuned the notes while looking at these same clips. Right now I'm recording new clips and hand-transcribing them, so I can grade it on audio it hasn't seen.
+This is a small test set (25 transmissions), and I tuned the notes while looking at these same transmissions. Right now I'm recording new clips and hand-transcribing them, so I can grade it on audio it hasn't seen.
+
+## Example
+
+One short exchange from my recordings (p-05), landing on 22L.
+
+**My hand transcript**
+```
+hello good afternoon delta 263 heavy we are about to turn [unclear] with runway 22 left
+delta 263 heavy tower wind 250 at 21 runway 22 left clear to land
+[unclear] runway 22 left delta 2
+```
+
+**Whisper's transcript**
+```
+praha good afternoon lufthansa two six three heavy about to turn final for the ils runway two two left lufthansa two six three heavy kennedy tower wind two five zero at two one runway two two left clear to land clear to land runway two two left lufthansa two six three heavy
+```
+It got the runway, the wind and "clear to land", and even caught "final for the ILS" where I couldn't. But funnily it turned Delta into Lufthansa and added "praha" (Prague), because the model was trained mostly on European ATC.
+
+**RAG explanation of line 2**
+> This is the tower clearing Delta 263 Heavy to land on runway 22 Left, and giving the wind as from 250 degrees at 21 knots.
+
+**Before and after RAG** (p-04: "delta 451 heavy ... company traffic ahead in sight one mile final ...")
+- Without RAG: *"The pilot is reporting that the traffic ahead is in sight, one mile out on final approach..."* Wrong speaker.
+- With RAG: *"The controller is calling Delta 451 heavy to point out company traffic, another Delta aircraft about one mile ahead on final approach, and is checking whether the crew has it in sight."* Right.
 
 ## Running it
 

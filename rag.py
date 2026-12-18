@@ -1,5 +1,5 @@
 '''
-same as explain.py but with rag: for each call it looks up the 3 closest notes from knowledge/notes.txt
+Same as explain.py but with rag: for each call it looks up the 3 closest notes from knowledge/notes.txt
 and gives them to claude as reference. claude can then use faa/jfk facts instead of guessing
 it reads lines from clips-context.json (the before) and writes clips-rag.json (the after) to compare
 '''

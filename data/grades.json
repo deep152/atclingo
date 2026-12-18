@@ -1,0 +1,102 @@
+{
+  "p-01 line 1": {
+    "context": "c",
+    "rag": "c"
+  },
+  "p-01 line 2": {
+    "rag": "c",
+    "context": "c"
+  },
+  "p-01 line 3": {
+    "context": "c",
+    "rag": "c"
+  },
+  "p-01 line 4": {
+    "rag": "c",
+    "context": "c"
+  },
+  "p-01 line 5": {
+    "rag": "w",
+    "context": "c"
+  },
+  "p-01 line 6": {
+    "rag": "c",
+    "context": "c"
+  },
+  "p-01 line 7": {
+    "context": "p",
+    "rag": "c"
+  },
+  "p-02 line 1": {
+    "rag": "p",
+    "context": "w"
+  },
+  "p-02 line 3": {
+    "rag": "p",
+    "context": "c"
+  },
+  "p-03 line 1": {
+    "rag": "c",
+    "context": "c"
+  },
+  "p-03 line 2": {
+    "rag": "p",
+    "context": "p"
+  },
+  "p-03 line 3": {
+    "context": "c",
+    "rag": "c"
+  },
+  "p-03 line 4": {
+    "context": "p",
+    "rag": "c"
+  },
+  "p-03 line 5": {
+    "rag": "c",
+    "context": "w"
+  },
+  "p-04 line 1": {
+    "rag": "c",
+    "context": "c"
+  },
+  "p-04 line 2": {
+    "rag": "c",
+    "context": "c"
+  },
+  "p-04 line 4": {
+    "context": "w",
+    "rag": "c"
+  },
+  "p-04 line 5": {
+    "rag": "c",
+    "context": "w"
+  },
+  "p-04 line 6": {
+    "rag": "w",
+    "context": "w"
+  },
+  "p-04 line 7": {
+    "rag": "w",
+    "context": "w"
+  },
+  "p-04 line 8": {
+    "rag": "c",
+    "context": "p"
+  },
+  "p-04 line 9": {
+    "context": "w",
+    "rag": "c"
+  },
+  "p-05 line 1": {
+    "rag": "c",
+    "context": "c"
+  },
+  "p-05 line 2": {
+    "rag": "c",
+    "context": "c"
+  },
+  "p-05 line 3": {
+    "rag": "c",
+    "context": "c"
+  }
+}
